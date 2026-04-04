@@ -43,9 +43,9 @@ body {
     align-items: center;
 
     position: relative;
-    box-shadow: 0 1px 2px rgba(0,0,0,0.06),
-                0 2px 4px rgba(0,0,0,0.08),
-                0 4px 8px rgba(0,0,0,0.1);
+    box-shadow: 0 1px 6px rgba(46, 47, 66, 0.08),
+                0 1px 1px rgba(46, 47, 66, 0.16),
+                0 2px 1px rgba(46, 47, 66, 0.08);
 }
 
 .underline::after {
@@ -93,7 +93,7 @@ body {
 
 .menu-nav {
     position: relative;
-    transition: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+    transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
     font-weight: 500;
     font-size: 16px;
     line-height: 1.5;
@@ -102,7 +102,11 @@ body {
     text-decoration: none;
     display: block;
     padding: 24px 0;
-} 
+}
+
+.menu-nav.active {
+    color: var(--ocean);
+}
 
 .menu-nav:hover{
     color: var(--ocean);
@@ -316,7 +320,7 @@ body {
     height: 40px;
     border-radius: 50%;
     padding: 12px;
-    transition: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+    transition: backgraund-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 .link-svg:focus,
 .link-svg:hover{
@@ -414,7 +418,9 @@ body {
 }
 
 .sec-op-li:hover {
-    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    box-shadow: 0 1px 6px rgba(46, 47, 66, 0.08),
+                0 1px 1px rgba(46, 47, 66, 0.16),
+                0 2px 1px rgba(46, 47, 66, 0.08);
 }
 
 .sec-op-pod-li{
@@ -533,13 +539,12 @@ body {
     height: 40px;
     border-radius: 50%;
     padding: 12px;
-    transition: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+    transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .link-svg-f:hover,
 .link-svg-f:focus {
     background-color: var(--green);
-    transition: background-color 250ms cubic-bezier(0.4,0,0.2,1);
 }
 
 .soc-med{
